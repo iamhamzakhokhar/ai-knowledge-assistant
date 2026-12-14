@@ -32,7 +32,7 @@ services:
     network_mode: none
 
   postgres:
-    image: pgvector/pgvector:0.8.7-pg18
+    image: pgvector/pgvector:1.0.0-pg18
     environment:
       POSTGRES_USER: aka_owner
       POSTGRES_DB: knowledge_assistant
